@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <meta
@@ -10,13 +11,522 @@
       content="Colin's 2026 Recap"
     />
     <link rel="apple-touch-icon" href="favicon.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
+    <script src="script.js" defer></script>
     <title>2026 Recap</title>
-    <body>
-      Coming Soon
-    </body>
   </head>
+
+  <body>
+    <header class="topnav">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-controls="siteNavigation"
+        aria-expanded="false"
+      >
+        <span class="menu-icon" aria-hidden="true">&#9776;</span>
+      </button>
+      <h1 class="site-title">2026 Recap</h1>
+    </header>
+
+    <div
+      class="drawer-backdrop"
+      id="drawerBackdrop"
+      aria-hidden="true"
+      hidden
+    ></div>
+
+    <nav class="site-navigation" id="siteNavigation" aria-label="Main navigation" aria-hidden="true">
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close navigation">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <a href="#1se">1 Second Everyday</a>
+      <a href="#movies">Movies</a>
+      <a href="#television">Television</a>
+      <a href="#games">Video Games</a>
+      <a href="#books">Books</a>
+    </nav>
+
+    <main class="recap-content" id="main-content">
+      <section class="recap-section" id="home" aria-labelledby="heading-home"><header class="section-heading">
+        <h2 id="heading-home">2026 In Review</h2>
+      </header>
+        <p>For several years now I have been cataloging my year via my 1 Second Everyday video and tracking all the entertainment media I have experienced.</p>
+        <p>I really enjoy doing this as a way to look back on this year and ones past, and I hope that it can spark discussion with others as well.</p>
+      </section>
+      
+      <section class="recap-section" id="1se" aria-labelledby="heading-1se">
+        <header class="section-heading">
+          <h2 id="heading-1se">1 Second Everyday</h2>
+        </header>
+        <div class="section-description">
+          <p>This is my 10th year putting together a <a href="https://1se.co/" target="_blank">1 Second Everyday</a> video.</p>
+          <p>I love how it triggers these memories in my brain and takes me back to those moments. Most of it is of my daughters, but its fun to see all the people that pop up in the video.</p>
+        </div>
+        <div class="embedded-video">
+          TODO Video Goes Here
+        </div>
+      </section>
+
+      <section class="recap-section" id="movies" aria-labelledby="heading-movies">
+        <header class="section-heading">
+          <h2 id="heading-movies">Movies</h2>
+          <p class="subheading">See my Letterboxd year in review <a href="https://letterboxd.com/coling/year/2026/" target="_blank">here</a>.</p>
+        </header>
+        <div class="section-description">
+          <p>TODO</p>
+        </div>
+        <div class="rating-lists">
+          <div class="list-group">
+            <h3>Top New Releases</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/you-can-see-everything/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-2000-0-3000-crop.jpg?v=84f6724d74" alt="You Can See Everything poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">You Can See Everything</span>
+                    <span class="item-watched">Watched on October 23rd</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/digger-2026/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/1/3/2/6/8/8/1132688-digger-2026-0-2000-0-3000-crop.jpg?v=81ec883a95" alt="Digger poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Digger</span>
+                    <span class="item-watched">Watched on October 10th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/the-drama/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/2/0/5/4/9/4/1205494-the-drama-0-2000-0-3000-crop.jpg?v=2320acafd5" alt="The Drama poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Drama</span>
+                    <span class="item-watched">Watched on June 3rd</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/the-invite-2026/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-2000-0-3000-crop.jpg?v=ee72905e48" alt="The Invite poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Invite</span>
+                    <span class="item-watched">Watched on October 29th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/the-odyssey-2026/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-2000-0-3000-crop.jpg?v=1eed046d0c" alt="The Odyssey poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Odyssey</span>
+                    <span class="item-watched">Watched on July 18th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+          <div class="list-group">
+            <h3>Top First Time Watches</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/sentimental-value-2025/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/0/1/3/3/5/7/1013357-sentimental-value-2025-0-2000-0-3000-crop.jpg?v=e89e64a309" alt="Sentimental Value poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Sentimental Value (2025)</span>
+                    <span class="item-watched">Watched on February 2nd</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/the-edge-of-seventeen/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/3/1/1/8/9/4/311894-the-edge-of-seventeen-0-2000-0-3000-crop.jpg?v=2bd20dc1af" alt="The Edge of Seventeen poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Edge of Seventeen (2016)</span>
+                    <span class="item-watched">Watched on June 4th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/memories-of-murder/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/sm/upload/84/xt/e8/mw/gawnVe9cFowdoDLo9Pok12NTw39-0-2000-0-3000-crop.jpg?v=7cad204593" alt="Memories of Murder poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Memories of Murder (2003)</span>
+                    <span class="item-watched">Watched on January 29th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/portrait-of-a-lady-on-fire/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/4/6/0/8/3/0/460830-portrait-of-a-lady-on-fire-0-2000-0-3000-crop.jpg?v=79b0f67aa9" alt="Portrait of a Lady on Fire poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Portrait of a Lady on Fire (2019)</span>
+                    <span class="item-watched">Watched on June 25th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://letterboxd.com/coling/film/the-secret-agent-2025/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://a.ltrbxd.com/resized/film-poster/1/1/0/4/3/4/8/1104348-the-secret-agent-2025-0-2000-0-3000-crop.jpg?v=3bcd2a3e02" alt="The Secret Agent poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Secret Agent (2025)</span>
+                    <span class="item-watched">Watched on March 15th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="recap-section" id="television" aria-labelledby="heading-television">
+        <header class="section-heading">
+          <h2 id="heading-television">Television</h2>
+          <p class="subheading">See my year in television on <a href="https://www.serializd.com/user/ColinG" target="_blank">Serializd</a>.</p>
+        </header>
+        <div class="section-description">
+          <p>TODO</p>
+        </div>
+        <div class="rating-lists">
+          <div class="list-group">
+            <h3>Top New Releases</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/95632969" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg" alt="Widow's Bay poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Widow's Bay - Season 1</span>
+                    <span class="item-watched">Finished on October 28th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/60806203" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/ehddE5xt4kqpSLk5c374h94zfVd.jpg" alt="Last One Laughing UK poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Last One Laughing UK - Series 2</span>
+                    <span class="item-watched">Finished on April 1st</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/100643941" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg" alt="Carrie poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Carrie - Season 1</span>
+                    <span class="item-watched">Finished on December 9th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/100804651" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg" alt="Cunk on Cinema poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Cunk on Cinema - Miniseries</span>
+                    <span class="item-watched">Finished on December 10th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/67829436" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/m4JnADIJkF5ck6jq7GUEcPBKxd0.jpg" alt="Star Trek: Starfleet Academy poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Star Trek: Starfleet Academy - Season 1</span>
+                    <span class="item-watched">Finished on June 1st</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+          <div class="list-group">
+            <h3>Top First Time Watches</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://www.serializd.com/review/52823486" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://image.tmdb.org/t/p/original/22nh2kTuFpitrqTxxixhWjxEqFa.jpg" alt="Long Story Short poster" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Long Story Short - Season 1 (2025)</span>
+                    <span class="item-watched">Finished on January 16th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="recap-section" id="games" aria-labelledby="heading-games">
+        <header class="section-heading">
+          <h2 id="heading-games">Video Games</h2>
+          <p class="subheading">See my Backloggd recap <a href="https://backloggd.com/u/ColinG/recap/2026/" target="_blank">here</a>.</p>
+        </header>
+        <div class="section-description">
+          <p>TODO</p>
+        </div>
+        <div class="rating-lists">
+          <div class="list-group">
+            <h3>Top New Releases</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/5032357/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/coca0t.jpg" alt="The Message From Deep Space cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Message From Deep Space</span>
+                    <span class="item-watched">Finished on July 31st</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/5612808/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/coax94.jpg" alt="Monomoon cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Monomoon</span>
+                    <span class="item-watched">Finished on November 24th</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/4559909/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobdts.jpg" alt="Titanium Court cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Titanium Court</span>
+                    <span class="item-watched">Finished on May 5th</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/4739274/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/co4g15.jpg" alt="Mina the Hollower cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Mina the Hollower</span>
+                    <span class="item-watched">Finished on June 5th</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="TODO" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9n5k.jpg" alt="Mewgenics cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Mewgenics</span>
+                    <span class="item-watched">Not quite finished, but played 100+ hours</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+          <div class="list-group">
+            <h3>Top First Time Plays</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/3969900/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6llb.jpg" alt="Baby Steps cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Baby Steps (2025)</span>
+                    <span class="item-watched">Finished on January 11th</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/5450521/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/co70oi.jpg" alt="Mouthwashing cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Mouthwashing (2024)</span>
+                    <span class="item-watched">Finished on October 18th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/4608360/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/cocdlv.jpg" alt="Dave the Diver cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Dave the Diver (2023)</span>
+                    <span class="item-watched">Finished on May 12th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/4501100/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7fw1.jpg" alt="Exit 8 cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Exit 8 (2023)</span>
+                    <span class="item-watched">Finished on April 22nd</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://backloggd.com/u/ColinG/review/5509430/" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/co94k9.jpg" alt="and Roger cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">and Roger (2025)</span>
+                    <span class="item-watched">Finished on November 4th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="recap-section" id="books" aria-labelledby="heading-books">
+        <header class="section-heading">
+          <h2 id="heading-books">Books</h2>
+          <p class="subheading">See my year in review both on <a href="https://app.thestorygraph.com/stats/colingooding?year=2026" target="_blank">StoryGraph</a> 
+            and <a href="https://www.goodreads.com/user/year_in_books/2026/4255816" target="_blank">Goodreads</a>.</p>
+        </header>
+        <div class="section-description">
+          <p>TODO</p>
+        </div>
+        <div class="rating-lists">
+          <div class="list-group">
+            <h3>Top New Releases</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/8914946571" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1782397961l/245320375._SY475_.jpg" alt="Blacktail cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Blacktail</span>
+                    <span class="item-subtitle">by Scott Hawkins</span>
+                    <span class="item-watched">Finished on September 14th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/8704782571" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753932705l/238226942._SY475_.jpg" alt="Yesteryear cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Yesteryear</span>
+                    <span class="item-subtitle">by Caro Claire Burke</span>
+                    <span class="item-watched">Finished on June 25th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/8490722138" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1753453851l/233411679._SY475_.jpg" alt="Son of Nobody cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Son of Nobody</span>
+                    <span class="item-subtitle">by Yann Martel</span>
+                    <span class="item-watched">Finished on April 9th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/9126588982" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1767644639l/241683548._SY475_.jpg" alt="Exit Party cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Exit Party</span>
+                    <span class="item-subtitle">by Emily St. John Mandel</span>
+                    <span class="item-watched">Finished on December 5th</span>
+                    <span class="item-rating" role="img" aria-label="3 out of 5 stars">★★★☆☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/9103006719" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1758942718l/242118949._SY475_.jpg" alt="The Dragon Has Some Complaints cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Dragon Has Some Complaints</span>
+                    <span class="item-subtitle">by  John Wiswell</span>
+                    <span class="item-watched">Finished on November 21st</span>
+                    <span class="item-rating" role="img" aria-label="2 out of 5 stars">★★☆☆☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+          <div class="list-group">
+            <h3>Top First Time Reads</h3>
+            <ol class="ranked-items">
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/8816911476" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1290500936l/944334.jpg" alt="All My Friends Are Superheroes cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">All My Friends Are Superheroes (2003)</span>
+                    <span class="item-subtitle">by Andrew Kaufman</span>
+                    <span class="item-watched">Finished on July 29th</span>
+                    <span class="item-rating" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/8671472139" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1453225113l/26892110.jpg" alt="The Library at Mount Char cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Library at Mount Char</span>
+                    <span class="item-subtitle">by Scott Hawkins</span>
+                    <span class="item-watched">Finished on June 14th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/9164192290" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751978801l/13456414._SY475_.jpg" alt="A Short Stay in Hell cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">A Short Stay in Hell</span>
+                    <span class="item-subtitle">by Steven L. Peck</span>
+                    <span class="item-watched">Finished on December 4th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/9102938168" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1223664870l/406235.jpg" alt="Giovanni's Room cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">Giovanni's Room</span>
+                    <span class="item-subtitle">by James Baldwin</span>
+                    <span class="item-watched">Finished on November 4th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+              <li class="recap-item">
+                <a class="item-link" href="https://www.goodreads.com/review/show/9102969458" target="_blank" rel="noopener noreferrer">
+                  <img class="item-image" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1735662086l/150247395._SY475_.jpg" alt="The Tainted Cup cover" width="500" height="750">
+                  <div class="item-details">
+                    <span class="item-title">The Tainted Cup</span>
+                    <span class="item-subtitle">by Robert Jackson Bennett</span>
+                    <span class="item-watched">Finished on November 10th</span>
+                    <span class="item-rating" role="img" aria-label="4 out of 5 stars">★★★★☆</span>
+                  </div>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
